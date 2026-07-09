@@ -1,0 +1,458 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#081b29;
+    color:#fff;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:20px 10%;
+    background:#081b29;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+    box-shadow:0 0 10px rgba(0,0,0,.3);
+}
+
+.logo{
+    font-size:28px;
+    color:#00abf0;
+    text-decoration:none;
+    font-weight:700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:17px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00abf0;
+}
+
+/* ===========================
+   HOME
+=========================== */
+
+.home{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 10%;
+}
+
+.home-content{
+    max-width:600px;
+}
+
+.home-content h3{
+    font-size:30px;
+}
+
+.home-content h1{
+    font-size:58px;
+    color:#00abf0;
+}
+
+.home-content h2{
+    font-size:28px;
+    margin:15px 0;
+}
+
+.home-content p{
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.btn{
+
+    display:inline-block;
+
+    padding:12px 30px;
+
+    background:#00abf0;
+
+    color:#081b29;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+.btn:hover{
+
+    background:white;
+
+    transform:translateY(-5px);
+
+}
+
+/* ===========================
+   SOCIAL ICONS
+=========================== */
+
+.social-icons{
+
+margin:30px 0;
+
+}
+
+.social-icons a{
+
+display:inline-flex;
+
+justify-content:center;
+
+align-items:center;
+
+width:45px;
+
+height:45px;
+
+border:2px solid #00abf0;
+
+border-radius:50%;
+
+margin-right:15px;
+
+text-decoration:none;
+
+color:#00abf0;
+
+font-size:20px;
+
+transition:.4s;
+
+}
+
+.social-icons a:hover{
+
+background:#00abf0;
+
+color:#081b29;
+
+transform:scale(1.1);
+
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+
+.home-image img{
+
+width:370px;
+
+height:370px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:6px solid #00abf0;
+
+box-shadow:0 0 30px #00abf0;
+
+}
+
+/* ===========================
+   COMMON SECTION
+=========================== */
+
+section{
+
+padding:100px 10%;
+
+}
+
+.heading{
+
+font-size:40px;
+
+text-align:center;
+
+margin-bottom:50px;
+
+}
+
+.heading span{
+
+color:#00abf0;
+
+}
+/* ===========================
+   ABOUT
+=========================== */
+
+.about{
+    background:#112e42;
+}
+
+.about-content{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.9;
+    font-size:18px;
+}
+
+/* ===========================
+   EDUCATION
+=========================== */
+
+.education-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.edu-card{
+    background:#112e42;
+    padding:25px;
+    border-radius:15px;
+    transition:.4s;
+    border:2px solid transparent;
+}
+
+.edu-card:hover{
+    border-color:#00abf0;
+    transform:translateY(-10px);
+}
+
+.edu-card h3{
+    color:#00abf0;
+    margin-bottom:10px;
+}
+
+.edu-card span{
+    color:#ccc;
+    font-size:14px;
+}
+
+/* ===========================
+   SKILLS
+=========================== */
+
+.skill-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:18px;
+}
+
+.skill{
+    padding:12px 22px;
+    background:#112e42;
+    border:2px solid #00abf0;
+    border-radius:30px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.skill:hover{
+    background:#00abf0;
+    color:#081b29;
+    transform:scale(1.08);
+}
+
+/* ===========================
+   INTERNSHIP
+=========================== */
+
+.intern-card{
+    max-width:800px;
+    margin:auto;
+    background:#112e42;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    transition:.4s;
+}
+
+.intern-card:hover{
+    transform:translateY(-10px);
+}
+
+.intern-card h3{
+    color:#00abf0;
+    margin-bottom:10px;
+}
+
+.intern-card h4{
+    margin-bottom:15px;
+}
+
+/* ===========================
+   PROJECTS
+=========================== */
+
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.project-card{
+    background:#112e42;
+    padding:25px;
+    border-radius:15px;
+    transition:.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #00abf0;
+}
+
+.project-card h3{
+    color:#00abf0;
+    margin-bottom:15px;
+}
+
+/* ===========================
+   CERTIFICATES
+=========================== */
+
+.certificate-box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.certificate-card{
+    background:#112e42;
+    padding:20px 35px;
+    border-radius:10px;
+    border:2px solid #00abf0;
+    transition:.3s;
+}
+
+.certificate-card:hover{
+    background:#00abf0;
+    color:#081b29;
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+
+.contact-box{
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+}
+
+.contact-box p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    background:#06141f;
+    text-align:center;
+    padding:25px;
+    font-size:15px;
+}
+
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+
+@media(max-width:991px){
+
+header{
+    padding:20px 5%;
+}
+
+.home{
+    flex-direction:column-reverse;
+    text-align:center;
+    gap:40px;
+}
+
+.home-image img{
+    width:280px;
+    height:280px;
+}
+
+.home-content h1{
+    font-size:42px;
+}
+
+.home-content h2{
+    font-size:22px;
+}
+
+section{
+    padding:80px 5%;
+}
+
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+nav a{
+    margin:10px;
+}
+
+}
+.hidden{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all .8s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+nav a.active{
+    color:#00abf0;
+    font-weight:600;
+}
